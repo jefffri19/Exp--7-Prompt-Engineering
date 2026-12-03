@@ -41,22 +41,29 @@ Midjourney
 Algorithm:
 Step 1: Select the Reference Image
 Choose or use the provided image for reproduction.
+
 Step 2: Analyze the Image
 Identify major components and visual details.
+
 Step 3: Create Initial Prompt
 Write a basic text-to-image prompt.
+
 Step 4: Generate Initial Output
 Use AI image generation tool to generate the image.
+
 Step 5: Refine the Prompt
 Improve the prompt using detailed descriptions.
 Add style, lighting, texture, and composition details.
+
 Step 6: Generate Final Output
 Produce improved image output.
+
 Step 7: Compare the Results
 Compare original and generated images.
 Document differences and improvements.
 
 Output:
+https://github.com/user-attachments/files/28452115/PROMPT.EX.7.pdf
 
 Result:
 Thus, the original image was successfully reproduced using prompt engineering techniques and AI image generation tools.
